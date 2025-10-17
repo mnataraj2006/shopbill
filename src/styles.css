@@ -1,0 +1,10 @@
+body { font-family: system-ui, Arial; padding: 24px; background: #f6f8fa }
+.container { max-width: 900px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 6px 18px rgba(0,0,0,0.06) }
+.item-row { display: grid; grid-template-columns: 1fr 80px 120px 80px; gap: 8px; margin-bottom: 8px }
+.item-row input { padding: 8px }
+.controls { display:flex; gap:12px; align-items:center; margin-top:12px }
+.bill { margin-top: 20px; border-top:1px solid #eee; padding-top:12px }
+.row { display:flex; justify-content:space-between; padding:6px 0 }
+.total { font-size:1.1rem }
+button { padding:8px 12px }
+.remove { background:#ff4d4f; color:white; border:none; padding:8px }
